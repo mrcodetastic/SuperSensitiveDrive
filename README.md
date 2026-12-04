@@ -25,7 +25,7 @@ And look: if you've got piles of space (or someone else's bandwidth, backup quot
 ### Main Utility Window
 ![Super Sensitive Drive GUI](assets/screenshot-app.png)
 
-### Mounted `PRIVATESS (S:)` Drive in Windows Explorer
+### Mounted as `PRIVATESS (S:)` Drive in Windows Explorer
 ![Mounted PRIVATESS Drive in Explorer](assets/screenshot-explorer.jpg)
 
 ---
